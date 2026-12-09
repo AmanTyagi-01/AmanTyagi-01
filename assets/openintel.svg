@@ -1,12 +1,20 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420">
-<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0B1220"/><stop offset="1" stop-color="#1E293B"/></linearGradient></defs>
-<rect width="800" height="420" rx="24" fill="url(#g)"/>
-<circle cx="720" cy="30" r="150" fill="#2DD4BF" opacity=".14"/>
-<rect x="48" y="42" width="48" height="6" rx="3" fill="#2DD4BF"/>
-<text x="48" y="112" font-family="Segoe UI,Arial" font-size="44" font-weight="700" fill="#F8FAFC">OpenIntel</text>
-<text x="48" y="152" font-family="Segoe UI,Arial" font-size="23" fill="#CBD5E1">Live Data Dashboard</text>
-<text x="48" y="192" font-family="Consolas,monospace" font-size="17" fill="#2DD4BF">React · FastAPI · MapLibre</text>
-<rect x="48" y="216" width="704" height="1" fill="#FFFFFF" opacity=".14"/>
-<rect x="48" y="268" width="205" height="38" rx="19" fill="#FFFFFF" opacity=".08" stroke="#2DD4BF" stroke-opacity=".45"/><text x="150" y="292" text-anchor="middle" font-family="Segoe UI,Arial" font-size="15" fill="#E2E8F0">OpenSky</text><rect x="278" y="268" width="205" height="38" rx="19" fill="#FFFFFF" opacity=".08" stroke="#2DD4BF" stroke-opacity=".45"/><text x="380" y="292" text-anchor="middle" font-family="Segoe UI,Arial" font-size="15" fill="#E2E8F0">NASA FIRMS</text><rect x="508" y="268" width="205" height="38" rx="19" fill="#FFFFFF" opacity=".08" stroke="#2DD4BF" stroke-opacity=".45"/><text x="610" y="292" text-anchor="middle" font-family="Segoe UI,Arial" font-size="15" fill="#E2E8F0">GDELT</text><rect x="48" y="320" width="205" height="38" rx="19" fill="#FFFFFF" opacity=".08" stroke="#2DD4BF" stroke-opacity=".45"/><text x="150" y="344" text-anchor="middle" font-family="Segoe UI,Arial" font-size="15" fill="#E2E8F0">Map</text><rect x="278" y="320" width="205" height="38" rx="19" fill="#FFFFFF" opacity=".08" stroke="#2DD4BF" stroke-opacity=".45"/><text x="380" y="344" text-anchor="middle" font-family="Segoe UI,Arial" font-size="15" fill="#E2E8F0">Live</text>
-<text x="48" y="398" font-family="Segoe UI,Arial" font-size="12" fill="#64748B">Project visual — illustrative card, not a screenshot</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="460" viewBox="0 0 800 460" role="img">
+<rect width="800" height="460" fill="#191b18"/>
+<rect width="800" height="460" fill="#191b18"/>
+<text x="48" y="70" font-family="Georgia,serif" font-size="42" fill="#F7F5F0">OpenIntel</text>
+<text x="50" y="104" font-family="ui-monospace,Menlo,monospace" font-size="16" fill="#B6A99A">REACT · FASTAPI · MAPLIBRE</text>
+
+<polygon points="400,150 720,300 400,420 80,300" fill="#2c2a24"/>
+<polygon points="400,150 720,300 400,420 80,300" fill="none" stroke="#B6A99A" stroke-width="2"/>
+<g stroke="#A6A39D" opacity="0.45"><path d="M240 225 L560 375M560 225 L240 375M400 150 V420M80 300 H720"/></g>
+<path id="route" d="M300 252 Q400 175 470 208 T600 288" fill="none" stroke="#C6A779" stroke-width="3" stroke-dasharray="8 8"><animate attributeName="stroke-dashoffset" values="32;0" dur="1.6s" repeatCount="indefinite"/></path>
+<circle r="6" fill="#F7F5F0"><animateMotion dur="5s" repeatCount="indefinite" path="M300 252 Q400 175 470 208 T600 288"/></circle>
+<g><animateTransform attributeName="transform" type="translate" values="0 -14;0 0;0 -14" dur="2.6s" repeatCount="indefinite"/>
+<path d="M300 250 c-16-22-16-42 0-42 s16 20 0 42z" fill="#B4654A"/><circle cx="300" cy="224" r="6" fill="#F7F5F0"/></g>
+<circle cx="300" cy="254" r="10" fill="none" stroke="#C6A779"><animate attributeName="r" values="6;24" dur="2.4s" begin="0.0s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.8;0" dur="2.4s" begin="0.0s" repeatCount="indefinite"/></circle><g><animateTransform attributeName="transform" type="translate" values="0 -14;0 0;0 -14" dur="3.1s" repeatCount="indefinite"/>
+<path d="M470 205 c-16-22-16-42 0-42 s16 20 0 42z" fill="#B4654A"/><circle cx="470" cy="179" r="6" fill="#F7F5F0"/></g>
+<circle cx="470" cy="209" r="10" fill="none" stroke="#C6A779"><animate attributeName="r" values="6;24" dur="2.4s" begin="0.6s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.8;0" dur="2.4s" begin="0.6s" repeatCount="indefinite"/></circle><g><animateTransform attributeName="transform" type="translate" values="0 -14;0 0;0 -14" dur="3.6s" repeatCount="indefinite"/>
+<path d="M600 285 c-16-22-16-42 0-42 s16 20 0 42z" fill="#B4654A"/><circle cx="600" cy="259" r="6" fill="#F7F5F0"/></g>
+<circle cx="600" cy="289" r="10" fill="none" stroke="#C6A779"><animate attributeName="r" values="6;24" dur="2.4s" begin="1.2s" repeatCount="indefinite"/><animate attributeName="opacity" values="0.8;0" dur="2.4s" begin="1.2s" repeatCount="indefinite"/></circle>
+<circle cx="50" cy="418" r="2" fill="#C6A779" opacity="0.25"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="3s" begin="0.0s" repeatCount="indefinite"/></circle><circle cx="68" cy="418" r="2" fill="#C6A779" opacity="0.33"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="3s" begin="0.25s" repeatCount="indefinite"/></circle><circle cx="86" cy="418" r="2" fill="#C6A779" opacity="0.41000000000000003"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="3s" begin="0.5s" repeatCount="indefinite"/></circle><circle cx="104" cy="418" r="2" fill="#C6A779" opacity="0.49"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="3s" begin="0.75s" repeatCount="indefinite"/></circle><circle cx="122" cy="418" r="2" fill="#C6A779" opacity="0.5700000000000001"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="3s" begin="1.0s" repeatCount="indefinite"/></circle><circle cx="140" cy="418" r="2" fill="#C6A779" opacity="0.65"><animate attributeName="opacity" values="0.15;0.9;0.15" dur="3s" begin="1.25s" repeatCount="indefinite"/></circle>
 </svg>
