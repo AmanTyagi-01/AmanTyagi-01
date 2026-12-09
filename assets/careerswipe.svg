@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="420" viewBox="0 0 800 420">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#111827"/><stop offset="1" stop-color="#1E293B"/></linearGradient></defs>
+<rect width="800" height="420" rx="24" fill="url(#g)"/>
+<circle cx="720" cy="30" r="150" fill="#818CF8" opacity=".14"/>
+<rect x="48" y="42" width="48" height="6" rx="3" fill="#818CF8"/>
+<text x="48" y="112" font-family="Segoe UI,Arial" font-size="44" font-weight="700" fill="#F8FAFC">CareerSwipe AI</text>
+<text x="48" y="152" font-family="Segoe UI,Arial" font-size="23" fill="#CBD5E1">Resume &amp; ATS Matching</text>
+<text x="48" y="192" font-family="Consolas,monospace" font-size="17" fill="#818CF8">Flutter · Firebase · In Progress</text>
+<rect x="48" y="216" width="704" height="1" fill="#FFFFFF" opacity=".14"/>
+<rect x="48" y="268" width="205" height="38" rx="19" fill="#FFFFFF" opacity=".08" stroke="#818CF8" stroke-opacity=".45"/><text x="150" y="292" text-anchor="middle" font-family="Segoe UI,Arial" font-size="15" fill="#E2E8F0">Resume</text><rect x="278" y="268" width="205" height="38" rx="19" fill="#FFFFFF" opacity=".08" stroke="#818CF8" stroke-opacity=".45"/><text x="380" y="292" text-anchor="middle" font-family="Segoe UI,Arial" font-size="15" fill="#E2E8F0">Skills</text><rect x="508" y="268" width="205" height="38" rx="19" fill="#FFFFFF" opacity=".08" stroke="#818CF8" stroke-opacity=".45"/><text x="610" y="292" text-anchor="middle" font-family="Segoe UI,Arial" font-size="15" fill="#E2E8F0">ATS Score</text><rect x="48" y="320" width="205" height="38" rx="19" fill="#FFFFFF" opacity=".08" stroke="#818CF8" stroke-opacity=".45"/><text x="150" y="344" text-anchor="middle" font-family="Segoe UI,Arial" font-size="15" fill="#E2E8F0">Match</text><rect x="278" y="320" width="205" height="38" rx="19" fill="#FFFFFF" opacity=".08" stroke="#818CF8" stroke-opacity=".45"/><text x="380" y="344" text-anchor="middle" font-family="Segoe UI,Arial" font-size="15" fill="#E2E8F0">Swipe</text>
+<text x="48" y="398" font-family="Segoe UI,Arial" font-size="12" fill="#64748B">Project visual — illustrative card, not a screenshot</text>
+</svg>
